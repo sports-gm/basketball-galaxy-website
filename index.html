@@ -56,22 +56,46 @@
             font-size: 0.95rem;
             line-height: 1.5;
         }
-        .app-store-btn {
+        /* Consistent button system - all buttons same size */
+        .btn {
             display: inline-block;
-            margin-top: 30px;
-        }
-        .app-store-btn img {
-            height: 50px;
-        }
-        .coming-soon {
-            display: inline-block;
-            background: #f7931e;
-            color: #1a1a2e;
+            min-width: 220px;
             padding: 15px 40px;
             border-radius: 8px;
             font-weight: 600;
             font-size: 1.1rem;
+            text-decoration: none;
+            text-align: center;
+            transition: transform 0.2s, opacity 0.2s;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
+        }
+        .btn-primary {
+            background: #f7931e;
+            color: #1a1a2e;
+        }
+        .btn-secondary {
+            background: rgba(255,255,255,0.1);
+            color: #fff;
+            border: 2px solid #f7931e;
+        }
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
             margin-top: 30px;
+        }
+        .app-store-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 220px;
+        }
+        .app-store-btn img {
+            height: 50px;
         }
         footer {
             margin-top: 80px;
@@ -94,7 +118,7 @@
         <h1>Basketball Galaxy Manager</h1>
         <p class="tagline">Build your dynasty across the stars</p>
 
-        <div class="features">
+        <div class="features" id="features">
             <div class="feature">
                 <h3>Manage Your Franchise</h3>
                 <p>Take control of every aspect - from drafting rookies to negotiating contracts and managing your salary cap.</p>
@@ -113,12 +137,18 @@
             </div>
         </div>
 
-        <div class="coming-soon">Coming Soon to the App Store</div>
+        <div class="buttons">
+            <span class="btn btn-primary">Coming Soon to App Store</span>
+            <a href="#features" class="btn btn-secondary">Learn More</a>
+        </div>
 
         <!-- Replace with actual App Store link when available -->
-        <!-- <a class="app-store-btn" href="https://apps.apple.com/app/idYOURAPPID">
-            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
-        </a> -->
+        <!-- <div class="buttons">
+            <a class="app-store-btn" href="https://apps.apple.com/app/idYOURAPPID">
+                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+            </a>
+            <a href="#features" class="btn btn-secondary">Learn More</a>
+        </div> -->
 
         <footer>
             <p><a href="privacy.html">Privacy Policy</a> | <a href="mailto:support@example.com">Contact</a></p>
